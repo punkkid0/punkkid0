@@ -15,6 +15,8 @@ I’m especially interested in work where **software engineering meets cybersecu
 ## 🌐 Portfolio & Socials
 
 [![GitHub](https://img.shields.io/badge/GitHub-punkkid0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/punkkid0)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Oghenovo%20Akpor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oghenovo-akpor)
+[![AFRIFIT](https://img.shields.io/badge/AFRIFIT-afrifitwellness.com-15803D?style=for-the-badge&logo=googlechrome&logoColor=white)](https://afrifitwellness.com)
 <!-- Optional later:
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-%23000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-SITE.com)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
@@ -27,6 +29,9 @@ I’m especially interested in work where **software engineering meets cybersecu
 |---------|------|------|
 | **Afrifit** | Case study (source private) | [afrifit-case-study](https://github.com/punkkid0/afrifit-case-study) |
 | **Payment Clearance** | Case study (source private) | [payment-clearance-portfolio](https://github.com/punkkid0/payment-clearance-portfolio) |
+| **UNICROSS Clearance (Python)** | Python + PostgreSQL clearance system | [unicross-clearance-python](https://github.com/punkkid0/unicross-clearance-python) |
+| **Payment Verification & Clearance** | React + Express + PostgreSQL | [payment-verification-clearance-system](https://github.com/punkkid0/payment-verification-clearance-system) |
+| **Sales Prediction System** | PHP/MySQL shop + Flask LSTM forecasting | [sales-prediction-management-system](https://github.com/punkkid0/sales-prediction-management-system) |
 | **MP3 Tag** | Public Python tool | [Ramseverywhere_mp3tag](https://github.com/punkkid0/Ramseverywhere_mp3tag) |
 | **MP4 → Sticker** | Public Python tool | [mp4-to-sticker](https://github.com/punkkid0/mp4-to-sticker) |
 | **Ramseverywhere Snipe** | Public OSINT CLI | [ramseverywhere_snipe](https://github.com/punkkid0/ramseverywhere_snipe) |
@@ -37,6 +42,7 @@ I’m especially interested in work where **software engineering meets cybersecu
 ## Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
